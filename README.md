@@ -147,6 +147,7 @@ StickerをParticleでばらまく用途にご利用ください。
     本商品のShaderはUnityの深度情報を利用しているため、使用する際は
 	    - Directional Light (Realtime Mode, Shadow)
 	    - [VUdon - Depth Buffer Toolkit](https://github.com/Varneon/VUdon-DepthBufferToolkit)  
+		- [DepthTextureGen](https://onotchi.booth.pm/items/7899649)  
 
 	    のような手段でDepth Textureを発行してください。
 
